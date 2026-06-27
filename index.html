@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🎵 Music Video Match — Spin It!</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button class="sound-toggle" id="soundToggle">🔊 Sound: On</button>
+
+  <h1>🎵 Music Video Match</h1>
+  <p class="subtitle">Spin the Topic to set your challenge — then find a matching music video. Genre &amp; decade are bonus points!</p>
+
+  <div class="reels">
+    <div class="reel-card topic">
+      <div class="reel-label">🎯 Topic</div>
+      <div class="reel-window">
+        <div class="reel-strip" id="topicStrip"></div>
+        <div class="reel-pointer"></div>
+      </div>
+      <button class="spin-btn" id="spinTopic">Spin Topic</button>
+    </div>
+
+    <div class="reel-card genre">
+      <div class="reel-label">🎸 Genre <span class="bonus-tag">bonus</span></div>
+      <div class="reel-window">
+        <div class="reel-strip" id="genreStrip"></div>
+        <div class="reel-pointer"></div>
+      </div>
+      <button class="spin-btn" id="spinGenre">Spin Genre</button>
+    </div>
+
+    <div class="reel-card decade">
+      <div class="reel-label">📅 Decade <span class="bonus-tag">bonus</span></div>
+      <div class="reel-window">
+        <div class="reel-strip" id="decadeStrip"></div>
+        <div class="reel-pointer"></div>
+      </div>
+      <button class="spin-btn" id="spinDecade">Spin Decade</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="ghost-btn" id="spinBoth">🎲 Spin All</button>
+    <button class="ghost-btn" id="reset">↺ Reset</button>
+  </div>
+
+  <div class="result" id="result"></div>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
